@@ -1,0 +1,69 @@
+# Pruebas A/B · perfil de Nicolás en LinkedIn
+
+Pedido de Nicolás (25/11/2026): iterar siempre, ver qué funciona más y qué menos, con pruebas A/B.
+
+## Reglas
+
+- Una sola variable por prueba. Lo demás igual (nicho, largo del texto, pregunta al final, 3 hashtags, 9:00).
+- A y B se alternan de día en las fechas sugeridas, para que el día de la semana no decida el resultado.
+- Cada prueba necesita al menos 4 posts publicados por lado. Con tan pocas impresiones, una semana no alcanza.
+- Métricas a los 7 días de publicado (Buffer `list_posts` con `includeMetrics: true`): impresiones, alcance,
+  reacciones, comentarios. Se gana por impresiones medianas y por reacciones + comentarios.
+- Si la diferencia es chica (menos de 30 %) o hay menos de 4 posts por lado, se anota "sin ganador" y se repite.
+- El que gana pasa a ser el estándar en INSTRUCCIONES y se arranca la prueba siguiente.
+
+## Punto de partida (métricas de Buffer al 25/11/2026)
+
+| Fecha | Formato | Tema | Impresiones | Alcance | Reacciones | Comentarios |
+|---|---|---|---|---|---|---|
+| 2026-07-22 | Imagen fija (machete "Tabla periódica logística") | Logística | 9.448 | 5.904 | 137 | 3 |
+| 2026-07-24 | Imagen fija + opinión ("¿Un WMS es un gasto?") | Logística | 2.765 | 1.753 | 38 | 1 |
+| 2026-07-22 | Imagen (guía de conceptos) | Logística | 160 | 90 | 2 | 0 |
+| 2026-07-24 | Imagen ("¿Todavía gestionás tu inventario en Excel?") | Logística | 134 | 75 | 0 | 0 |
+| 2026-11-17 | Carrusel PDF | Fórmula de Excel | 57 | 34 | 0 | 0 |
+| 2026-11-17 | Video animado 6 s | 4 datos de ecommerce | 29 | 13 | 1 | 0 |
+| 2026-11-18 | Video animado | Tareas de la tienda para la IA | 34 | 23 | 0 | 0 |
+| 2026-11-18 | Video animado | Carrito abandonado | 52 | 30 | 1 | 0 |
+| 2026-11-19 | Video animado | Punto de pedido de stock | 54 | 42 | 0 | 0 |
+| 2026-11-24 | Video animado | Planilla de ventas con IA | 24 | 17 | 0 | 0 |
+
+Los videos animados tuvieron de 7 a 20 personas que los vieron, con 1 a 3 segundos de visionado en total:
+la gente pasa de largo. Lo único que despegó fue la imagen fija tipo machete, de logística (la red de Nicolás).
+
+## Prueba 1 · Formato: imagen fija vs video animado (desde el 25/11)
+
+Nicolás publica los borradores cuando quiere y no siempre en el orden sugerido (24/11 salió el banco/06 y 25/11 el
+banco/11, ambos video). Por eso la prueba no depende de la fecha: cada post publicado se anota con su formato y
+se comparan los dos grupos. Para que haya de los dos, en Buffer quedan mezclados.
+
+**A · imagen fija (portada JPG de la pieza, mismo texto):**
+
+| Pieza | Id Buffer | Fecha sugerida | Publicado | Impresiones | Alcance | Reacciones | Comentarios |
+|---|---|---|---|---|---|---|---|
+| banco/01 markup vs margen | 6afefa57b3b455c2f56f06c5 | 01/12 | | | | | |
+| banco/07 fotos de producto | 6afefa59443a2a9f2fc1aea3 | 03/12 | | | | | |
+| banco/13 precio desde el margen | 6afefa7db3b455c2f56f1a62 | 09/12 | | | | | |
+| banco/02 punto de equilibrio | 6afefa7fb3b455c2f56f1b04 | 15/12 | | | | | |
+
+**B · video animado:**
+
+| Pieza | Id Buffer | Fecha sugerida | Publicado | Impresiones | Alcance | Reacciones | Comentarios |
+|---|---|---|---|---|---|---|---|
+| banco/06 planilla de ventas con IA | 6afefa81fd08883b646ad3f3 | — | 24/11 | 24 | 17 | 0 | 0 |
+| banco/11 tres mails automáticos | 6afefa7f03dff68ab45b777e | — | 25/11 | | | | |
+| banco/10 respuestas de WhatsApp | 6afefa58fd08883b646ac235 | 02/12 | | | | | |
+| banco/16 ROAS | 6afefa59443a2a9f2fc1afff | 04/12 | | | | | |
+| (más los videos que quedan: 03, 04, 05, 08, 12, 14, 15, semana-2026-11-23/06) | | | | | | | |
+
+Se cierra cuando haya 4 publicados de cada lado, medidos a los 7 días.
+
+## Próximas pruebas (en este orden, salvo que Nicolás pida otra cosa)
+
+2. **Tema:** logística y operación (su red) vs ecommerce + IA, con el formato que gane la prueba 1.
+3. **Gancho:** abrir con una pregunta u opinión discutible ("¿Un WMS es un gasto?") vs abrir con un dato.
+4. **Tipo de pieza:** machete de referencia para guardar (tabla, glosario, checklist) vs ejemplo con una cuenta.
+
+## Posts de referencia que mandó Nicolás
+
+- 25/11: https://lnkd.in/p/e7JSuGgt y https://lnkd.in/p/e6AEwB87. LinkedIn no deja leerlos desde la tarea; falta
+  que Nicolás pegue el texto o una captura para sacar el común denominador.

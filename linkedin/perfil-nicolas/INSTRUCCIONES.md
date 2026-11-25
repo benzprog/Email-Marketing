@@ -23,6 +23,15 @@ criterio, se actualiza acá. Es un trabajo aparte de la página de Pana (`linked
 - **3 posts por semana: martes, miércoles y jueves a las 9:00** (`-03:00`) de la semana siguiente.
   Separados de la página de Pana (11:00) para que no compitan entre sí.
 
+## 00. Iterar con pruebas A/B (Nicolás, 25/11/2026) · manda sobre todo lo demás
+
+- Ver `pruebas.md`: una variable por prueba, A y B alternados de día, 2 semanas por prueba.
+- **Cada sábado, antes de armar nada:** traer las métricas de los posts publicados (Buffer `list_posts`,
+  status `sent`, `includeMetrics: true`), completar la tabla de la prueba en curso y, si la prueba terminó,
+  anotar el ganador, pasarlo a estándar en esta sección y armar la prueba siguiente.
+- Si falta pasar una pieza al formato del lado que le toca (por ejemplo, video a imagen), hacerlo en el borrador.
+- En el aviso del sábado, una línea con cómo viene la prueba (los números, sin conclusiones antes de tiempo).
+
 ## 0. Lo último que pidió Nicolás (17/11/2026) · manda sobre lo que sigue
 
 - **Formato: infografía animada** (no carrusel). Una pieza de 1080 x 1350 con título arriba y 4 tarjetas en grilla
