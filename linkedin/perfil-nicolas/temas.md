@@ -32,6 +32,14 @@
 | 2026-12-17 09:00 | banco/04 | Un cliente que vuelve vale más | 6afefa80b3b455c2f56f1b69 | Borrador |
 | 2026-12-18 09:00 | banco/06 | Subí tu planilla de ventas y preguntale | 6afefa81fd08883b646ad3f3 | Borrador |
 
+## Machetes de imagen fija (26/11, Prueba 1 lado A)
+
+| Fecha sugerida | Pieza | Tema | Id Buffer | Estado |
+|---|---|---|---|---|
+| 2026-12-11 09:00 | semana-2026-11-30/07 | Tabla periódica del ecommerce (30 conceptos) | 6b0835ba4554371a1460065a | Borrador |
+| 2026-12-18 09:00 | semana-2026-11-30/08 | Tabla periódica de la IA (30 palabras) | 6b0835bba9849181fe5452cf | Borrador |
+| 2026-12-22 09:00 | semana-2026-11-30/09 | 12 cuentas si vendés online (fórmula + ejemplo) | 6b0835bca9849181fe545300 | Borrador |
+
 ## Casos reales de IA en Pana ya contados
 
 (Marcar acá cuál de los casos de la sección 3 ya salió, para no repetirlo.)

@@ -44,13 +44,16 @@ se comparan los dos grupos. Para que haya de los dos, en Buffer quedan mezclados
 | banco/07 fotos de producto | 6afefa59443a2a9f2fc1aea3 | 03/12 | | | | | |
 | banco/13 precio desde el margen | 6afefa7db3b455c2f56f1a62 | 09/12 | | | | | |
 | banco/02 punto de equilibrio | 6afefa7fb3b455c2f56f1b04 | 15/12 | | | | | |
+| 07 tabla periódica del ecommerce (machete) | 6b0835ba4554371a1460065a | 11/12 | | | | | |
+| 08 tabla periódica de la IA (machete) | 6b0835bba9849181fe5452cf | 18/12 | | | | | |
+| 09 12 cuentas de una tienda (machete) | 6b0835bca9849181fe545300 | 22/12 | | | | | |
 
 **B · video animado:**
 
 | Pieza | Id Buffer | Fecha sugerida | Publicado | Impresiones | Alcance | Reacciones | Comentarios |
 |---|---|---|---|---|---|---|---|
-| banco/06 planilla de ventas con IA | 6afefa81fd08883b646ad3f3 | — | 24/11 | 24 | 17 | 0 | 0 |
-| banco/11 tres mails automáticos | 6afefa7f03dff68ab45b777e | — | 25/11 | | | | |
+| banco/06 planilla de ventas con IA | 6afefa81fd08883b646ad3f3 | — | 24/11 | 33 (al 26/11) | 21 | 0 | 0 |
+| banco/11 tres mails automáticos | 6afefa7f03dff68ab45b777e | — | 25/11 | 39 (al 26/11) | 23 | 1 | 1 |
 | banco/10 respuestas de WhatsApp | 6afefa58fd08883b646ac235 | 02/12 | | | | | |
 | banco/16 ROAS | 6afefa59443a2a9f2fc1afff | 04/12 | | | | | |
 | (más los videos que quedan: 03, 04, 05, 08, 12, 14, 15, semana-2026-11-23/06) | | | | | | | |
@@ -67,3 +70,6 @@ Se cierra cuando haya 4 publicados de cada lado, medidos a los 7 días.
 
 - 25/11: https://lnkd.in/p/e7JSuGgt y https://lnkd.in/p/e6AEwB87. LinkedIn no deja leerlos desde la tarea; falta
   que Nicolás pegue el texto o una captura para sacar el común denominador.
+
+Nota: los machetes 07, 08 y 09 (26/11) siguen el modelo de la "Tabla periódica logística". Si se publican antes que
+las portadas del banco, cuentan igual como lado A; en el análisis separar machete vs portada si hay diferencia grande.
