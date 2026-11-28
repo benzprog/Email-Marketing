@@ -44,6 +44,11 @@ Sirve para no repetir temas. Cada semana se agrega al final.
 | 2026-11-25 | 11:00 | Video "Casa de iluminación": 3 datos de la ficha para el mostrador (dimerizable, tensión, casquillo) | Video | 6b0191ed846b0ee907097736 |
 | 2026-11-26 | 11:00 | Video "Pared oficina": EN 12464-1:2021 pide luz mínima en paredes y techo, no solo en el escritorio | Video | 6b0191f3d5eabfb8cc2e2bdf |
 | 2026-11-27 | 11:00 | Video "Depósito": pregunta abierta, ¿stock, precio o tiempo de entrega? | Video | 6b0191f88bd84d5966ea0695 |
+| 2026-11-30 | 11:00 | Video "Pin pong": qué mandar en el primer mensaje para que la cotización salga de una (5 datos) | Video | 6b0acc3fc6d7f1e72241178c |
+| 2026-12-01 | 11:00 | Obra de un cliente: palier con jardín, 3 luces numeradas (foto real del Drive, "AER Julian Alvarez") | Foto | 6b0acc490f9559e0ce10c7bc |
+| 2026-12-02 | 11:00 | Video "Plantilla" (videos de Pana): medición de iluminación, Res. SRT 84/2012, puntos (x+2)², 0,8 m, uniformidad Emín ≥ Emed/2 | Video | 6b0acc548e7dd71de78b9d17 |
+| 2026-12-03 | 11:00 | Producto Tenaruz: mini spot fijo COB 3 W, hueco de 28 mm (pieza del 14/11 que no había salido) | Foto de producto | 6b0acc5cb793a21e71e2cb47 |
+| 2026-12-04 | 11:00 | Video "Plantilla" (Producción septiembre): dicroica IP20 dentro de aplique IP65 Tenaruz (la protección la da el artefacto) | Video | 6b0acc68b8ec87c6cec54d78 |
 
 ## Rotación de productos Tenaruz
 
@@ -61,9 +66,9 @@ Familias de la lista mayorista de noviembre de 2026. Marcar la fecha cuando salg
 | Bipin G9 220 V | COB 3 W y SMD 6 W | Revisar foto / Sí | |
 | Gota E27 y bulbo A60 | Gota 5 W (y dimerizable), A60 12 W dimerizable, A60 12/24 V 9 W | Sí, gota G45 5 W en 3 temperaturas / Sí | |
 | Tubo T5 18 W | Liquidación | Revisar / Sí | |
-| Minispots COB 220 V | Fijo Ø38 y móvil Ø52, blanco y negro | Sí / Sí (ficha nueva del fijo negro 3 W 3000 K) | Pieza lista sin publicar: `semana-2026-11-16/04_minispot_cob_3w.png` (texto en las notas del 16/11); usar cuando no queden videos |
+| Minispots COB 220 V | Fijo Ø38 y móvil Ø52, blanco y negro | Sí / Sí (ficha nueva del fijo negro 3 W 3000 K) | 2026-12-03 (foto de producto: mini spot fijo COB 3 W negro/blanco, `semana-2026-11-30/04_minispot_cob_3w.png`) |
 | Spot de embutir para minidicroica | Antideslumbrante Ø64 | Sí / Revisar | |
-| Apliques de aluminio GU10 | Curvo y recto, 1 y 2 luces, negro | Sí (con fotos de ambiente) / Sí | 2026-11-11 (carrusel: IP65, clase I, 7 W máx., medidas, bulto) |
+| Apliques de aluminio GU10 | Curvo y recto, 1 y 2 luces, negro | Sí (con fotos de ambiente) / Sí | 2026-11-11 (carrusel: IP65, clase I, 7 W máx., medidas, bulto); 2026-12-04 (video: dicroica IP20 dentro del aplique IP65) |
 | Estacas | Aluminio GU10, para minidicroica, solar | Sí / Sí | 2026-11-19 (video "Estaca solar"; sin datos técnicos) |
 | Reflectores 12 V | 10, 30 y 50 W | Sí / Sí | |
 | Spots cabezal y plafones 12 V | Cabezal 2,5–3 W, plafón Ø60, paneles Ø70 y Ø83, minispot 1 W | Sí / Sí | |
@@ -74,8 +79,9 @@ Familias de la lista mayorista de noviembre de 2026. Marcar la fecha cuando salg
 
 Regla desde el 16/11/2026: video todos los días que se pueda, hasta usar todos los de las dos carpetas.
 Ninguno tiene descripción todavía; la tarea no puede verlos. Cada video se usa una sola vez.
-Después de la semana del 23/11 quedan 3 sin usar ("Pin pong" y los dos "Plantilla"): no alcanzan para la
-semana del 30/11 completa. Revisado el 21/11: no hay videos nuevos ni documento con descripción en ninguna carpeta.
+Después de la semana del 30/11 **no queda ningún video sin usar** (se publicaron "Pin pong" y los dos "Plantilla").
+Revisado el 28/11: no hay videos nuevos ni documento con descripción en ninguna carpeta. Hay que pedirle videos al equipo.
+Ojo: los videos están compartidos como "cualquier persona con el link" con rol de **editor**; alcanza con lector.
 Resultado del primero (al 14/11): 40 impresiones, 3 reacciones, 1 compartido, 20 % de interacción, 11 reproducciones (4 personas). Fue el mejor post de la semana del 9/11.
 
 | Archivo | Id de Drive | Peso | Publicado |
@@ -85,9 +91,9 @@ Resultado del primero (al 14/11): 40 impresiones, 3 reacciones, 1 compartido, 20
 | ¿Y todo esto? | 1pkjvvUUcomxq_t618-OCXOcfjmNGq2pP | 34 MB (27 s) | 2026-11-20 11:00 (6af85766918fe79d2e7b5a52) |
 | Producto nuevo | 1yMGUfEwItT_RqJEyPUIW0wradeeovzmY | 27 MB (19 s) | 2026-11-18 11:00 (6af8575f918fe79d2e7b5893) |
 | Casa de iluminación | 1y7avuXdjLmr5bO9jss0TLPjBApnj89th | 23 MB (17 s) | 2026-11-25 11:00 (6b0191ed846b0ee907097736) |
-| Pin pong | 120mDSUR_P2FAQQFIz-vnSgpF682rwuQ_ | 35 MB | |
+| Pin pong | 120mDSUR_P2FAQQFIz-vnSgpF682rwuQ_ | 35 MB (25 s) | 2026-11-30 11:00 (6b0acc3fc6d7f1e72241178c) |
 | Descargas | 1ljy1YtAZI_9cU1DO6DTjzvqm4J3znjEX | 28 MB (18 s) | 2026-11-24 11:00 (6b0191d78bd84d5966e9fe05) |
-| Plantilla | 1dlQxYJQp7F5YEcbW_Q62UTxQEzgRzXFn | 23 MB | |
+| Plantilla | 1dlQxYJQp7F5YEcbW_Q62UTxQEzgRzXFn | 23 MB (15 s) | 2026-12-02 11:00 (6b0acc548e7dd71de78b9d17) |
 
 Carpeta "Producción septiembre" (`1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L`, subidos el 8 y 9/10/2026, compartida el 16/11/2026):
 
@@ -97,7 +103,7 @@ Carpeta "Producción septiembre" (`1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L`, subidos e
 | Depósito | 1c7f3MArEL3MADhv6EJ8tKvmid3z3f9Px | 25 MB (17 s) | 2026-11-27 11:00 (6b0191f88bd84d5966ea0695) |
 | TENARUZ- versión corta | 1EVXQy-VcSz3pA9OoGayhoorNrcOXzsYv | 24 MB (17 s) | 2026-11-23 11:00 (6b0191ccd864a01105442ca1) |
 | TENARUZ- versión larga | 1PPxtdsCJjv0O0FxbS_E4DtPDvYyObcc7 | 101 MB | **No usar**: es el mismo video que la corta (Nicolás, 16/11) |
-| Plantilla | 17ufvaQCqFTIY2-WM8u0saYtOXL_HVxHb | 20 MB | (otro archivo que el "Plantilla" de la otra carpeta: distinto peso) |
+| Plantilla | 17ufvaQCqFTIY2-WM8u0saYtOXL_HVxHb | 20 MB (13 s) | 2026-12-04 11:00 (6b0acc68b8ec87c6cec54d78) (otro archivo que el "Plantilla" de la otra carpeta) |
 | Pared oficina | 1PMhcLsIIitWgGUBMEdnzvtAckVNFFEHJ | 23 MB (22 s) | 2026-11-26 11:00 (6b0191f3d5eabfb8cc2e2bdf) |
 
 ## Fotos de producto por SKU (carpeta 1F5i03qSXerH_Tu96_MIc8ITXot9XBLV2, revisadas el 10/11/2026)
@@ -178,6 +184,14 @@ Datos al 7/11/2026 para los posts hasta el 6/11, actualizados al 14/11/2026 para
 | 2026-11-18 | Video "Producto nuevo" (4 reproducciones, 3 personas) | Video | 8 | 3 | 0 | 0 | 0 |
 | 2026-11-19 | Video "Estaca solar" (1 reproducción) | Video | 2 | 1 | 0 | 0 | 0 |
 | 2026-11-20 | Video "¿Y todo esto?" (1 reproducción) | Video | 2 | 1 | 0 | 0 | 0 |
+| 2026-11-23 | Video "TENARUZ- versión corta" (1 reproducción) | Video | 3 | 2 | 0 | 0 | 0 |
+| 2026-11-24 | Video "Descargas" (1 reproducción) | Video | 4 | 2 | 0 | 0 | 0 |
+| 2026-11-25 | Video "Casa de iluminación" | Video | 4 | 1 | 0 | 0 | 0 |
+| 2026-11-26 | Video "Pared oficina" (EN 12464-1; 4 reproducciones, 3 personas) | Video | 22 | 8 | 0 | 0 | 0 |
+| 2026-11-27 | Video "Depósito" (pregunta abierta) | Video | 3 | 2 | 0 | 0 | 0 |
+
+Actualización al 28/11 de la semana del 16/11: Teatro San Martín 10 impresiones; "Producto nuevo" 9 (4 personas, 4 reproducciones);
+"Depósito2" 4; "Estaca solar" 3; "¿Y todo esto?" 3. Los de la semana del 23/11 todavía pueden sumar.
 
 Actualización al 21/11 de la semana del 9/11: video del depósito 46 impresiones, 6 personas, 3 reacciones, 1 compartido,
 14 reproducciones; foto del hall 43; carrusel de corriente de arranque 29 (1 reacción); apliques 25; código IK 23; UGR 21.
@@ -202,7 +216,14 @@ El mejor fue el carrusel del Teatro San Martín (9) y, entre los videos, "Produc
 video fue el mejor), así que se mantiene la mezcla. Toda la página cayó, no un formato: sin que el equipo comparta
 desde sus perfiles, el alcance es mínimo. Los números de los últimos días todavía pueden subir.
 
-### Qué dicen los estudios (consultado el 5/11/2026)
+#Lectura al 28/11: la semana del 23/11 (5 videos) siguió en el piso: 3 o 4 impresiones y 1 o 2 personas por post,
+salvo "Pared oficina" (22 impresiones, 8 personas, 4 reproducciones), el único con un tema técnico de norma. Lo que sobresale
+en las últimas semanas son los temas técnicos con dato concreto (norma, cálculo) y las fotos de obra, no el formato video en sí.
+Videos: la semana del 16/11 quedaron abajo del carrusel del Teatro, y la del 23/11 fue toda de video con el promedio más bajo
+desde octubre: es la segunda semana seguida floja para los videos (se avisa a Nicolás; la mezcla no se cambia sin que él lo diga).
+Por eso los textos de video de la semana del 30/11 llevan temas técnicos o prácticos con datos (Res. SRT 84/2012, IP20 vs IP65).
+
+## Qué dicen los estudios (consultado el 5/11/2026)
 
 - Formatos en páginas de empresa, tasa de interacción: documento/carrusel PDF 7,0 %, varias imágenes
   6,45 %, video 6,0 %, una imagen 5,3 %, texto 4,5 %, encuesta 4,2 %, link 3,25 %. En páginas de 1000 a
@@ -266,6 +287,20 @@ desde sus perfiles, el alcance es mínimo. Los números de los últimos días to
 - Textos de video escritos solo con el nombre del archivo y datos confirmados.
 - Cuando no queden videos: la foto "AER Julian Alvarez" y la pieza del mini spot COB 3 W siguen listas.
 
+## Notas de la semana del 30/11
+
+- Se usaron los últimos 3 videos sin usar (lunes, miércoles y viernes). Martes: foto de obra "AER Julian Alvarez" (palier, 3 luces,
+  `semana-2026-11-30/02_obra_palier_3_luces.png`, script `kit/ejemplos/foto_obra_palier.py`, foto en `obras/2026-12-01_palier_jardin.jpg`).
+  Jueves: producto Tenaruz, pieza del mini spot COB 3 W que había quedado sin publicar el 16/11.
+- Res. SRT 84/2012: verificado en la guía práctica de la SRT (argentina.gob.ar, res_srt_84_12-guia-practica.pdf): puntos (x+2)², x = índice
+  del local redondeado hacia arriba (4 desde 3), medición a 0,8 m, uniformidad Emín ≥ Emed/2, luxómetro calibrado con certificado
+  (calibración anual según fabricantes). Ejemplo 10 × 40 m con luminarias a 4 m = 16 puntos. No se publicaron valores en lux del
+  Anexo IV del Decreto 351/79 porque no se pudo abrir la tabla oficial.
+- IP20: primer dígito 2 = objetos de más de 12,5 mm, segundo dígito 0 = sin protección contra el agua (IEC 60529).
+- Desde la semana del 7/12, si no llegan videos nuevos: foto real (quedan fotos sin usar en "Proyectos clientes" y en las carpetas
+  de producto), después carruseles de productos Tenaruz que nunca salieron (MR11 3 W, AR70/AR111, PL-D G24D, G4 12 V, G9 SMD 6 W,
+  gota G45 y A60, stick T45, reflectores 12 V, fuentes switching slim).
+
 ## Prospectos (rotación de zonas)
 
 | Fecha | Zona | Planilla en Drive |
@@ -274,17 +309,15 @@ desde sus perfiles, el alcance es mínimo. Los números de los últimos días to
 | 2026-11-14 | GBA norte (20 empresas: Vicente López, San Isidro, San Fernando, Tigre, Escobar, Pilar, San Martín, Malvinas Argentinas, José C. Paz, San Miguel) | Prospectos LinkedIn 2026-11-14 |
 
 | 2026-11-21 | GBA oeste (20 empresas: La Matanza, Morón, Ituzaingó, Hurlingham, Tres de Febrero, Merlo, Moreno, General Rodríguez) | Prospectos LinkedIn 2026-11-21 |
+| 2026-11-28 | GBA sur (20 empresas: Avellaneda, Lanús, Lomas de Zamora, Quilmes, Berazategui, Florencio Varela, Almirante Brown, Esteban Echeverría, Ezeiza) | Prospectos LinkedIn 2026-11-28 |
 
-Próxima zona: GBA sur.
+Próxima zona: Córdoba.
 
 ## Banco de ideas (no publicadas todavía)
 
 - Producto: la línea completa en tres temperaturas (gota G45 5 W, MR11 3 W dimerizable, G4 COB 2 W, dicroica
   GU10 7 W) con las fotos nuevas de `kit/productos/`. Enfoque de nicho: qué dato de la ficha cambia entre una
   y otra (si cambia el flujo o el IRC) o cómo mantener la misma temperatura en toda una obra.
-- Producto: minispot fijo COB 3 W con driver incluido (hueco de 28 mm, clase II): dónde va y qué revisar antes
-  de cortar el cielorraso.
-- Dicroica IP20 dentro de un aplique IP65: la protección la da el artefacto, no la lámpara.
 
 - Debate: dónde dejar la fuente de la tira LED en un cielorraso de durlock. Quedó como borrador en
   Buffer (id 6ae5e505eaa24d6f9a76006f) el 5/11 para darle lugar a la foto de obra; se puede reprogramar.
