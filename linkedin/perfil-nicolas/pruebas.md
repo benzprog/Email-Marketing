@@ -46,19 +46,23 @@ se comparan los dos grupos. Para que haya de los dos, en Buffer quedan mezclados
 | banco/02 punto de equilibrio | 6afefa7fb3b455c2f56f1b04 | 15/12 | | | | | |
 | 07 tabla periódica del ecommerce (machete) | 6b0835ba4554371a1460065a | 11/12 | | | | | |
 | 08 tabla periódica de la IA (machete) | 6b0835bba9849181fe5452cf | 18/12 | | | | | |
-| 09 12 cuentas de una tienda (machete) | 6b0835bca9849181fe545300 | 22/12 | | | | | |
+| 09 12 cuentas de una tienda (machete) | 6b0835bca9849181fe545300 | 22/12 | 27/11 | 87 (al 5/12) | 61 | 1 | 0 |
 
 **B · video animado:**
 
 | Pieza | Id Buffer | Fecha sugerida | Publicado | Impresiones | Alcance | Reacciones | Comentarios |
 |---|---|---|---|---|---|---|---|
-| banco/06 planilla de ventas con IA | 6afefa81fd08883b646ad3f3 | — | 24/11 | 33 (al 26/11) | 21 | 0 | 0 |
-| banco/11 tres mails automáticos | 6afefa7f03dff68ab45b777e | — | 25/11 | 39 (al 26/11) | 23 | 1 | 1 |
+| banco/06 planilla de ventas con IA | 6afefa81fd08883b646ad3f3 | — | 24/11 | 35 (al 5/12) | 23 | 0 | 0 |
+| banco/11 tres mails automáticos | 6afefa7f03dff68ab45b777e | — | 25/11 | 56 (al 5/12) | 29 | 1 | 1 |
+| banco/14 reseñas | 6afefa3e03dff68ab45b599a | 27/11 | 26/11 | 42 (al 5/12) | 26 | 0 | 0 |
+| banco/15 descripción antes y después | 6afefa80abf4ba608b7506b1 | 16/12 | 1/12 | 79 (al 5/12, 4 días) | 50 | 0 | 0 |
 | banco/10 respuestas de WhatsApp | 6afefa58fd08883b646ac235 | 02/12 | | | | | |
 | banco/16 ROAS | 6afefa59443a2a9f2fc1afff | 04/12 | | | | | |
 | (más los videos que quedan: 03, 04, 05, 08, 12, 14, 15, semana-2026-11-23/06) | | | | | | | |
 
 Se cierra cuando haya 4 publicados de cada lado, medidos a los 7 días.
+
+Al 5/12: A tiene 1 publicado (machete 09: 87 impresiones, 1 reacción) y B tiene 4 (35 a 79 impresiones, 1 reacción y 1 comentario en total; el banco/15 todavía no cumple 7 días). Sigue abierta: faltan 3 del lado A. Los posts de texto de la tarea (novedad, caso, práctico) no entran en esta prueba.
 
 ## Próximas pruebas (en este orden, salvo que Nicolás pida otra cosa)
 
