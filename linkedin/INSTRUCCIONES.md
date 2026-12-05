@@ -18,7 +18,7 @@ Si Nicolás pide un cambio de criterio, se actualiza acá.
   `download_file_content`). Antes de publicar una: **tapar direcciones (calle y altura), apellidos, patentes y
   caras de particulares** (Nicolás, 9/11/2026: el número de departamento solo, sin dirección, se puede dejar), no inventar qué productos se usaron (describir solo lo que se ve) y
   guardar la pieza en `linkedin/obras/`. Anotar en `temas.md` qué fotos ya se usaron.
-  Usadas: "Casa cliente de noche" (5/11/2026), "AER Av Cordoba" (hall con listones, 12/11/2026), "AER Julian Alvarez" (palier con jardín, 1/12/2026).
+  Usadas: "Casa cliente de noche" (5/11/2026), "AER Av Cordoba" (hall con listones, 12/11/2026), "AER Julian Alvarez" (palier con jardín, 1/12/2026), "AER Pasaje1" (hall de doble altura, 8/12/2026), "Arquitecto Country" (techo de hormigón, 10/12/2026).
 - **Fotos de productos Tenaruz:** carpeta de Google Drive de Nicolás `1ftdxxme5BlmFje06BQVHOMcohV5OSUS4`
   (subcarpetas "Lamparas Led", "Fuentes Switching TZ", "Apliques y Estacas", "Proyectos Clientes").
   Las ya recortadas y listas para usar están en `linkedin/kit/productos/` (GU10 7 W, MR16 5 W en
@@ -324,6 +324,8 @@ Lo que dicen los estudios (resumen del 5/11/2026, ver detalle en `temas.md`):
    como `document`, ver sección 7). Confirmar en la respuesta que la imagen figura en formato 4:5
    (`width: 2160` y `height: 2700`, o 1080 × 1350 en piezas viejas), o que el carrusel figura como `carousel` con `application/pdf`.
    Si la imagen no se lee, no programar ese post sin imagen: reintentar o reemplazarlo.
+   **Confirmar también `status: "scheduled"`** en la respuesta: el 28/11 dos posts quedaron como `draft` al crearlos
+   y no salieron (se detectó el 5/12).
 7. Anotar la semana en `linkedin/temas.md` (fecha, hora, tema, formato, id de Buffer) y hacer push.
 8. Terminar con un resumen corto: tabla de la semana (día, hora, tema, formato), qué rindió mejor la
    semana anterior, qué se verificó, y "datos que necesito" si hubo temas de producto que quedaron
