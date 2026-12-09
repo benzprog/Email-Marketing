@@ -23,6 +23,33 @@ criterio, se actualiza acá. Es un trabajo aparte de la página de Pana (`linked
 - **3 posts por semana: martes, miércoles y jueves a las 9:00** (`-03:00`) de la semana siguiente.
   Separados de la página de Pana (11:00) para que no compitan entre sí.
 
+## 000. Replanteo del 9/12/2026 (Nicolás: "los posts no traccionan, rehagamos la idea") · manda sobre todo lo que sigue
+
+**Por qué.** Los 2 posts de logística de julio sacaron 9.453 y 2.766 impresiones; los 13 de ecommerce, IA y oficina
+desde noviembre, entre 33 y 87. Lo que dice la investigación del 9/12 (fuentes en `pruebas.md`, prueba 2):
+- Desde el 9/11 LinkedIn reparte fuera de tu red según si el tema del post coincide con tu perfil (titular, experiencia).
+  El perfil de Nicolás dice logística y supply chain (jefe de envíos en COTO). Cambiar de tema cuesta meses.
+- LinkedIn castiga lo genérico "con cara de IA" (opción "Parece contenido de IA" desde julio; 40 % menos de vistas).
+  Posts sin experiencia propia ni detalle concreto: unos 28 % menos de alcance; historias personales: 1,39 veces más.
+- Primera línea personal o con un número rinde más que una pregunta. Pedir comentarios explícitamente resta.
+  Pedir que lo guarden suma. El 85 % del alcance llega después de las 2 primeras horas, si hubo interacción temprana.
+- Video vertical corto rinde menos que imagen; nuestros videos de 6 a 8 s tuvieron segundos de visionado.
+
+**Qué se hace ahora:**
+- **Nicho: mitad logística (depósito, envíos, última milla, operación, IA aplicada a la logística) y mitad ecommerce
+  + IA**, alternados, para la prueba 2 (2 semanas). Ver `pruebas.md`.
+- **3 posts por semana**, martes a jueves 9:00 (este replanteo arrancó jueves 10 y viernes 11/12).
+- **Formato: imagen fija tipo machete** (tabla, KPIs con fórmula, dato con gráfico) en 1080 x 1350, o post de texto con
+  historia propia. **Nada de video animado.** Carrusel PDF solo si el contenido pide 6 a 10 láminas.
+- **Cada post lleva algo real de Nicolás:** su experiencia en logística (COTO), lo que hace con IA en una distribuidora,
+  o una historia que él cuente. Las historias las pasa Nicolás; **nunca inventarlas**. Si un post trae una opinión,
+  avisarle en el resumen para que la confirme.
+- Gancho: primera línea con un número o en primera persona. Sin "comentá", sin cadenas. Cierre con "Guardala" o
+  una pregunta genuina. 3 hashtags.
+- Actualidad del sector: ARLOG, CACE, revistas de logística (Logistec, Mercado), datos con fuente abierta.
+- Recordarle a Nicolás: contestar los comentarios en las 2 primeras horas y revisar que su titular diga logística
+  + IA aplicada (el titular decide a quién le muestra LinkedIn sus posts).
+
 ## 00. Iterar con pruebas A/B (Nicolás, 25/11/2026) · manda sobre todo lo demás
 
 - Ver `pruebas.md`: una variable por prueba, A y B alternados de día, 2 semanas por prueba.

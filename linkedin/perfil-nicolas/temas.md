@@ -51,6 +51,19 @@
 | 2026-12-09 09:00 | Caso Pana: la tarea de los sábados que arma la lista de unos 20 prospectos por zona con datos públicos; el contacto es a mano | Texto | 6b14122ab72dcf877c354a82 | `linkedin/INSTRUCCIONES.md` 8 bis y tabla "Prospectos" de `linkedin/temas.md` | Borrador (el mismo día está el banco/13) |
 | 2026-12-10 09:00 | Práctico: cruzar el stock con el listado nuevo del proveedor con BUSCARX / SI.ERROR(BUSCARV) y el pedido para la IA | Texto | 6b14122bd6128a66aca951de | Sintaxis de Excel en español | Borrador (el mismo día está el banco/08) |
 
+## Replanteo del 9/12/2026 (prueba 2: logística vs ecommerce + IA, imagen fija)
+
+El 9/12 se borraron de Buffer los 19 borradores viejos sin publicar (copia en `descartados/2026-12-09_borradores_borrados.md`).
+Las tablas de arriba quedan como historial; los que no dicen "Publicado" ya no existen en Buffer.
+
+| Fecha sugerida | Tema | Formato | Id Buffer | Fuente | Estado |
+|---|---|---|---|---|---|
+| 2026-12-10 09:00 | Logística: Barómetro ARLOG 2026, 6 % usa IA en procesos críticos; lo frena el personal y los datos | Imagen fija (semana-2026-12-07/10) | 6b1948da2640f681d1fd0487 | Barómetro ARLOG 2026 vía mercado.com.ar (1/12) y Noticias Argentinas (7/12) | Borrador |
+| 2026-12-11 09:00 | Ecommerce: tabla periódica del ecommerce (texto nuevo) | Imagen fija (semana-2026-11-30/07) | 6b0835ba4554371a1460065a | — | Borrador |
+| 2026-12-15 09:00 | Logística: los 12 KPIs del depósito con fórmula y ejemplo | Imagen fija (semana-2026-12-07/11) | 6b1948db82d9b3519eb29cf1 | Números de ejemplo | Borrador |
+| 2026-12-16 09:00 | IA: tabla periódica de la IA (texto nuevo) | Imagen fija (semana-2026-11-30/08) | 6b0835bba9849181fe5452cf | — | Borrador |
+| 2026-12-17 09:00 | Logística: historia real de Nicolás | Texto | — | La pasa Nicolás | Pendiente |
+
 ## Casos reales de IA en Pana ya contados
 
 (Marcar acá cuál de los casos de la sección 3 ya salió, para no repetirlo.)

@@ -64,9 +64,32 @@ Se cierra cuando haya 4 publicados de cada lado, medidos a los 7 días.
 
 Al 5/12: A tiene 1 publicado (machete 09: 87 impresiones, 1 reacción) y B tiene 4 (35 a 79 impresiones, 1 reacción y 1 comentario en total; el banco/15 todavía no cumple 7 días). Sigue abierta: faltan 3 del lado A. Los posts de texto de la tarea (novedad, caso, práctico) no entran en esta prueba.
 
+**Cierre de la prueba 1 (9/12/2026):** se corta sin los 4 publicados del lado A, por el replanteo. Los 6 videos
+publicados quedaron entre 35 y 87 impresiones, con segundos de visionado; la única imagen fija, 87. Con eso y lo que
+dicen los estudios (video vertical corto rinde 0,85 veces la imagen), se deja el video animado.
+
+## Prueba 2 · Tema: logística vs ecommerce + IA (desde el 10/12/2026, imagen fija en los dos lados)
+
+Pedido de Nicolás el 9/12: "mitad y mitad". Se alternan los días. Mismo formato (imagen fija tipo machete), mismo
+horario, primera línea con un número o en primera persona, cierre con "Guardala".
+
+| Lado | Pieza | Id Buffer | Fecha sugerida | Publicado | Impresiones | Alcance | Reacciones | Comentarios |
+|---|---|---|---|---|---|---|---|---|
+| Logística | 10 dato ARLOG: 6 % usa IA en procesos críticos | 6b1948da2640f681d1fd0487 | 10/12 | | | | | |
+| Ecommerce | 07 tabla periódica del ecommerce | 6b0835ba4554371a1460065a | 11/12 | | | | | |
+| Logística | 11 los 12 KPIs del depósito | 6b1948db82d9b3519eb29cf1 | 15/12 | | | | | |
+| IA | 08 tabla periódica de la IA | 6b0835bba9849181fe5452cf | 16/12 | | | | | |
+| Logística | (historia de Nicolás, cuando la pase) | | 17/12 | | | | | |
+
+Fuentes de la investigación del 9/12:
+- Richard van der Blom, Algorithm Insights 2026, actualización de noviembre (800.000 posts), resumido en
+  pettauer.net/en/linkedins-2026-algorithm-update-what-the-november-report-means-for-personal-profiles/
+- Cambios fechados de LinkedIn en 2026 (Profile Relevance del 9/11, "AI slop" de mayo a agosto): voicemoat.com/blog/linkedin-algorithm-changes-2026
+- postiv.ai/blog/linkedin-algorithm-2026 y zoomsphere.com/blog/linkedin-algorithm-2026-why-generic-ai-content-kills-your-organic-reach
+  (vendedores de herramientas: tomar sus números con cuidado).
+
 ## Próximas pruebas (en este orden, salvo que Nicolás pida otra cosa)
 
-2. **Tema:** logística y operación (su red) vs ecommerce + IA, con el formato que gane la prueba 1.
 3. **Gancho:** abrir con una pregunta u opinión discutible ("¿Un WMS es un gasto?") vs abrir con un dato.
 4. **Tipo de pieza:** machete de referencia para guardar (tabla, glosario, checklist) vs ejemplo con una cuenta.
 
