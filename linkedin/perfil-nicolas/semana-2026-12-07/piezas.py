@@ -98,7 +98,48 @@ def kpis():
             f'<div class="pie"><span>Nicolás Benítez</span><span>Números de ejemplo · guardalo</span></div></div>')
 
 
-PIEZAS = {"10_arlog_ia_logistica": arlog(), "11_kpis_deposito": kpis()}
+# ---------- 12 · Mis sistemas: 2 tareas de IA que corren solas cada sábado (hechos del repo) ----------
+FLUJOS = [
+    ("LinkedIn de la empresa", "#7c5cff", ["Mide cómo rindió la semana", "Elige qué publicar", "Arma las piezas", "Deja 5 posts programados"]),
+    ("Posibles clientes", "#19c37d", ["Elige una zona nueva", "Busca negocios con datos públicos", "Arma una planilla de 15 a 20", "El mensaje lo mando yo, a mano"]),
+]
+SIS_CSS = BASE + """
+#pz{background:#0e0e12;color:#fff}
+.ant{position:absolute;left:70px;top:70px;font:700 25px Inter;letter-spacing:.12em;color:#9b9bab}
+.t{position:absolute;left:68px;right:60px;top:112px;font:800 76px/1 Archivo;letter-spacing:-.045em}
+.t em{font-style:normal;color:#ffd23f}
+.fl{position:absolute;left:60px;right:60px}
+.fl .h{display:flex;align-items:center;gap:14px;font:800 34px Inter;margin-bottom:18px}
+.fl .h i{width:18px;height:18px;border-radius:50%}
+.pasos{display:flex;align-items:stretch;gap:0}
+.p{flex:1;background:#191921;border:2px solid #2a2a35;border-radius:16px;padding:16px 14px;font:700 24px/1.2 Inter;color:#e9e9f0;min-height:150px;display:flex;flex-direction:column}
+.p b{font:800 20px Inter;margin-bottom:10px}
+.ar{width:26px;flex:none;display:flex;align-items:center;justify-content:center;font:800 26px Inter;color:#55556a}
+.p.yo{background:transparent;border-style:dashed}
+.reg{position:absolute;left:60px;right:60px;top:1010px;border-radius:20px;background:#ffd23f;color:#111;padding:28px 32px}
+.reg .k{font:800 22px Inter;letter-spacing:.1em}
+.reg .v{margin-top:8px;font:800 40px/1.12 Archivo;letter-spacing:-.025em}
+.pie{position:absolute;left:68px;right:68px;bottom:40px;display:flex;justify-content:space-between;font:700 22px Inter;color:#8a8a9a}
+.pie span:first-child{color:#fff;font-weight:800}
+"""
+
+
+def sistemas():
+    tops, html = (370, 690), ""
+    for (nom, col, pasos), top in zip(FLUJOS, tops):
+        ps = ""
+        for i, p in enumerate(pasos):
+            yo = " yo" if " yo" in p else ""
+            ps += (f'<div class="p{yo}"><b style="color:{col}">{i + 1}</b>{p}</div>'
+                   + ('<div class="ar">→</div>' if i < len(pasos) - 1 else ""))
+        html += f'<div class="fl" style="top:{top}px"><div class="h"><i style="background:{col}"></i>{nom}</div><div class="pasos">{ps}</div></div>'
+    return (f'<style>{SIS_CSS}</style><div id="pz"><div class="ant">CADA SÁBADO, SIN QUE YO ABRA LA COMPU</div>'
+            f'<div class="t">2 tareas de IA<br>que <em>corren solas</em></div>{html}'
+            f'<div class="reg"><div class="k">LO QUE MÁS SIRVIÓ</div><div class="v">Reglas escritas. Cada error se convierte en una regla nueva.</div></div>'
+            f'<div class="pie"><span>Nicolás Benítez</span><span>Sistemas reales, armados con Claude</span></div></div>')
+
+
+PIEZAS = {"10_arlog_ia_logistica": arlog(), "11_kpis_deposito": kpis(), "12_mis_sistemas": sistemas()}
 
 with sync_playwright() as pw:
     b = pw.chromium.launch()
