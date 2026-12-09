@@ -68,20 +68,22 @@ Al 5/12: A tiene 1 publicado (machete 09: 87 impresiones, 1 reacción) y B tiene
 publicados quedaron entre 35 y 87 impresiones, con segundos de visionado; la única imagen fija, 87. Con eso y lo que
 dicen los estudios (video vertical corto rinde 0,85 veces la imagen), se deja el video animado.
 
-## Prueba 2 · Tema: logística vs ecommerce + IA (desde el 10/12/2026, imagen fija en los dos lados)
+## Prueba 2 · Tipo de post: "mis sistemas" (historia propia con IA) vs machete con IA (desde el 10/12/2026)
 
-Pedido de Nicolás el 9/12: "mitad y mitad". Se alternan los días. Mismo formato (imagen fija tipo machete), mismo
-horario, primera línea con un número o en primera persona, cierre con "Guardala".
+Cambiada el 9/12 a la tarde: Nicolás pidió que la IA sea el hilo de todos los temas, así que ya no se compara
+logística contra ecommerce. Se compara el tipo de post, con la IA en los dos lados.
 
 | Lado | Pieza | Id Buffer | Fecha sugerida | Publicado | Impresiones | Alcance | Reacciones | Comentarios |
 |---|---|---|---|---|---|---|---|---|
-| Logística | 10 dato ARLOG: 6 % usa IA en procesos críticos | 6b1948da2640f681d1fd0487 | 10/12 | | | | | |
-| Ecommerce | 07 tabla periódica del ecommerce | 6b0835ba4554371a1460065a | 11/12 | | | | | |
-| Logística | 11 los 12 KPIs del depósito | 6b1948db82d9b3519eb29cf1 | 15/12 | | | | | |
-| IA | 08 tabla periódica de la IA | 6b0835bba9849181fe5452cf | 16/12 | | | | | |
-| Logística | (historia de Nicolás, cuando la pase) | | 17/12 | | | | | |
+| Machete | 10 dato ARLOG: 6 % usa IA en procesos críticos | 6b1948da2640f681d1fd0487 | 10/12 | | | | | |
+| Mis sistemas | 12 dos tareas de IA que corren solas | 6b19a8dcb3ec537295afaed5 | 11/12 | | | | | |
+| Machete | 11 los 12 KPIs del depósito (+ pedido para la IA) | 6b1948db82d9b3519eb29cf1 | 15/12 | | | | | |
+| Machete | 08 tabla periódica de la IA | 6b0835bba9849181fe5452cf | 16/12 | | | | | |
+| Mis sistemas | el sistema que falló (posts que quedaron en borrador) | 6b19a8dc683a456f782b086d | 17/12 | | | | | |
 
 Fuentes de la investigación del 9/12:
+- Posts de ejecutivos argentinos que mejor rinden: heywill.ai/blog/argentine-executives-linkedin
+- Patrones de los creadores de IA con más alcance: magicpost.in/es/blog/mejores-creadores-de-linkedin-ia
 - Richard van der Blom, Algorithm Insights 2026, actualización de noviembre (800.000 posts), resumido en
   pettauer.net/en/linkedins-2026-algorithm-update-what-the-november-report-means-for-personal-profiles/
 - Cambios fechados de LinkedIn en 2026 (Profile Relevance del 9/11, "AI slop" de mayo a agosto): voicemoat.com/blog/linkedin-algorithm-changes-2026

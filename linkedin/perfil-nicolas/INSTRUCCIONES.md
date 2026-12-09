@@ -35,20 +35,31 @@ desde noviembre, entre 33 y 87. Lo que dice la investigación del 9/12 (fuentes 
   Pedir que lo guarden suma. El 85 % del alcance llega después de las 2 primeras horas, si hubo interacción temprana.
 - Video vertical corto rinde menos que imagen; nuestros videos de 6 a 8 s tuvieron segundos de visionado.
 
-**Qué se hace ahora:**
-- **Nicho: mitad logística (depósito, envíos, última milla, operación, IA aplicada a la logística) y mitad ecommerce
-  + IA**, alternados, para la prueba 2 (2 semanas). Ver `pruebas.md`.
-- **3 posts por semana**, martes a jueves 9:00 (este replanteo arrancó jueves 10 y viernes 11/12).
-- **Formato: imagen fija tipo machete** (tabla, KPIs con fórmula, dato con gráfico) en 1080 x 1350, o post de texto con
-  historia propia. **Nada de video animado.** Carrusel PDF solo si el contenido pide 6 a 10 láminas.
-- **Cada post lleva algo real de Nicolás:** su experiencia en logística (COTO), lo que hace con IA en una distribuidora,
-  o una historia que él cuente. Las historias las pasa Nicolás; **nunca inventarlas**. Si un post trae una opinión,
-  avisarle en el resumen para que la confirme.
+**Qué se hace ahora (actualizado el 9/12 a la tarde, pedido de Nicolás):**
+- **La IA es el hilo de todo, sea el tema que sea.** Palabras de Nicolás: "optimizar a full, implementar IA, hacer
+  sistemas full performer y optimizar hasta la última gota de mi vida". El tema puede ser logística, ecommerce,
+  ventas, startups o el día a día; el ángulo siempre es cómo se optimiza con IA y sistemas.
+- **Pilares** (en este orden de prioridad):
+  1. **Mis sistemas (construir a la vista):** lo que Nicolás automatizó de verdad, cómo funciona, qué falló y qué
+     regla nació de eso. Material real en este repo (tareas de los sábados de Pana: página de LinkedIn, prospectos,
+     medición; errores como los posts que quedaron en borrador el 28/11). Es lo que más alcance da (historia propia).
+     No inventar horas ahorradas ni resultados: si hace falta un número, pedírselo a Nicolás.
+  2. **Logística y operación optimizadas con IA:** machetes, KPIs, datos del sector (ARLOG, CACE), siempre con la
+     parte de "cómo te ayuda la IA" (un pedido para copiar, qué automatizar, cómo controlarlo).
+  3. **Novedad de IA traducida a "qué optimizo con esto"**, una por semana como mucho, verificada en la fuente.
+  4. **Opinión con experiencia:** una idea discutible respaldada por algo que vivió ("automatizar no es soltar",
+     "la IA no arregla un inventario mal cargado"). Avisarle a Nicolás para que la confirme.
+- Lo que funciona en LinkedIn Argentina (9/12): los posts de practicantes contando su uso real de IA (Pierpaolo
+  Barbieri, meses programando con IA, 531 reacciones) y los hitos o historias personales superan por lejos a
+  anuncios y reportes. "Comentá X y te lo mando" sube comentarios pero LinkedIn lo castiga: no se usa.
+- **3 posts por semana**, martes a jueves 9:00.
+- **Formato:** imagen fija (machete, diagrama del sistema, dato con gráfico) en 1080 x 1350, o texto con historia
+  propia. **Nada de video animado.** Carrusel PDF solo si el contenido pide 6 a 10 láminas.
+- **Historias de Nicolás:** él las pasa; nunca inventarlas. Si un post trae una opinión, avisarle para que la confirme.
 - Gancho: primera línea con un número o en primera persona. Sin "comentá", sin cadenas. Cierre con "Guardala" o
   una pregunta genuina. 3 hashtags.
-- Actualidad del sector: ARLOG, CACE, revistas de logística (Logistec, Mercado), datos con fuente abierta.
-- Recordarle a Nicolás: contestar los comentarios en las 2 primeras horas y revisar que su titular diga logística
-  + IA aplicada (el titular decide a quién le muestra LinkedIn sus posts).
+- Recordarle a Nicolás: contestar los comentarios en las 2 primeras horas y que su titular diga logística +
+  automatización con IA (el titular decide a quién le muestra LinkedIn sus posts).
 
 ## 00. Iterar con pruebas A/B (Nicolás, 25/11/2026) · manda sobre todo lo demás
 
