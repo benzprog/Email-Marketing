@@ -59,7 +59,8 @@ Si Nicolás pide un cambio de criterio, se actualiza acá.
   y la lista no coinciden, gana la lista y se anota la diferencia en el resumen.
 - **Videos de Pana:** dos carpetas compartidas de Google Drive, las dos se usan (Nicolás, 16/11/2026):
   "videos de Pana" `1liY7xWxTytcmyQZ-hR2rYvwPTUAtoN6L` (acceso de editor desde el 9/11/2026) y
-  "Producción septiembre" `1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L` (compartida el 16/11/2026). Ver la sección 7 bis.
+  "Producción septiembre" `1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L` (compartida el 16/11/2026) y
+  "Producción noviembre" `1Mr4WjpbUydBycjjOIsrrIW49jm1hnx3u` (compartida el 9/12/2026; Nicolás la llamó "videos nuevos de diciembre"). Ver la sección 7 bis.
 - **Kit visual:** `linkedin/kit/` (`html_kit.py`, logos, tipografía Archivo, fotos y piezas de ejemplo).
 
 ## 2. Calendario
@@ -248,9 +249,9 @@ iguales, demasiado texto y ninguna imagen. Para que parezca de diseño:
 
 ## 7 bis. Videos (pedido de Nicolás, 9/11/2026)
 
-- **De dónde salen:** carpetas de Drive "videos de Pana" `1liY7xWxTytcmyQZ-hR2rYvwPTUAtoN6L` y
-  "Producción septiembre" `1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L`. Se listan con `search_files` y `parentId`
-  (paginar con `pageToken`) y hay que revisar las dos cada sábado por si el equipo sumó videos.
+- **De dónde salen:** carpetas de Drive "videos de Pana" `1liY7xWxTytcmyQZ-hR2rYvwPTUAtoN6L`,
+  "Producción septiembre" `1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L` y "Producción noviembre" `1Mr4WjpbUydBycjjOIsrrIW49jm1hnx3u`. Se listan con `search_files` y `parentId`
+  (paginar con `pageToken`) y hay que revisar las tres cada sábado por si el equipo sumó videos.
   "TENARUZ- versión larga" y "TENARUZ- versión corta" son el mismo video: se publica **solo la corta**
   (Nicolás, 16/11/2026). Son videos hechos por el equipo para LinkedIn (.mov de 20 a 40 MB). Se pueden
   publicar tal cual; no hace falta tapar nada que el equipo haya filmado a propósito.

@@ -112,6 +112,21 @@ Carpeta "Producción septiembre" (`1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L`, subidos e
 | Plantilla | 17ufvaQCqFTIY2-WM8u0saYtOXL_HVxHb | 20 MB (13 s) | 2026-12-09 11:00 (6b1407084720f928013d3cc8) (otro archivo que el "Plantilla" de la otra carpeta). El post del 4/12 (6b0acc68b8ec87c6cec54d78) quedó en borrador y no salió |
 | Pared oficina | 1PMhcLsIIitWgGUBMEdnzvtAckVNFFEHJ | 23 MB (22 s) | 2026-11-26 11:00 (6b0191f3d5eabfb8cc2e2bdf) |
 
+Carpeta "Producción noviembre" (`1Mr4WjpbUydBycjjOIsrrIW49jm1hnx3u`, compartida por Nicolás el 9/12/2026, sin documento de descripción):
+
+| Archivo | Id de Drive | Peso | Publicado |
+|---|---|---|---|
+| Fuentes swiching | 1VuX4_NaiQkAl-QvExwhmnADJTR80Y4RH | 28 MB | |
+| Reflectores | 1mhllXm9Jph_kLSBPlt-_KxkyyTbjpkzx | 10 MB | |
+| Mini spots | 1Er7QzZxqsoUy8mRTpg4Wvo3d--tqchRX | 22 MB | |
+| Fin de año | 1e3szUKybqKSAbIvHflAxUSnzpfP0VtF1 | 29 MB | |
+| Presentamos a Yami | 1X3tsFx1u-Xz78-CqEMLeEZnq2vwc67WW | 38 MB | |
+| Estaca modificado | 1TcV7ihugV-3yguzCKoe2zw6o-2ADazsf | 11 MB | |
+| Promo bancaria | 1A6ttuqggWWWMENieijQPFqf2fNV1jV9x | 12 MB | Confirmar con Nicolás si sigue vigente y si se puede publicar (puede tener condiciones o precios) |
+| Promo pelotas | 1rQB1m3Ha05-KpL6yajyBsWIVQ3E-CGlJ | 11 MB | Confirmar con Nicolás si sigue vigente y si se puede publicar |
+
+"Estaca modificado" puede ser una versión nueva de "Estaca solar" (ya publicado el 19/11): confirmar antes de usarlo.
+
 ## Fotos de producto por SKU (carpeta 1F5i03qSXerH_Tu96_MIc8ITXot9XBLV2, revisadas el 10/11/2026)
 
 Archivo en `kit/productos/` = SKU + descripción. "No usar" = la imagen tiene un error y hay que pedir otra.
