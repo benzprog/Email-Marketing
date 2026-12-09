@@ -172,3 +172,21 @@ Guardalo para el próximo listado.
 ¿Qué cruce de planillas hacés todos los meses?
 
 #Excel #InteligenciaArtificial #Pymes
+
+## 6b0835ba4554371a1460065a · Tabla periódica del ecommerce (borrada el 9/12 a la tarde: el perfil pasa a IA en todos los temas)
+
+Imagen: `semana-2026-11-30/07_tabla_periodica_ecommerce.jpg`.
+
+30 conceptos que aparecen todos los días si vendés online, en una sola imagen.
+
+La armé con el mismo formato que la tabla periódica logística que compartí en julio, que fue la que más circuló.
+
+· Métricas: conversión, ticket promedio, carrito abandonado.
+· Precio y margen: margen, markup, punto de equilibrio.
+· Stock y logística: punto de pedido, stock de seguridad, última milla.
+· Marketing: ROAS, costo por cliente nuevo, mails automáticos.
+· Cliente: recompra, reseñas, compra sin cuenta.
+
+Guardala para tenerla a mano. Y si falta uno que usás siempre, decime cuál y la actualizo.
+
+#Ecommerce #VentasOnline #Pymes
