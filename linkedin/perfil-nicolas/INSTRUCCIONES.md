@@ -62,6 +62,12 @@ desde noviembre, entre 33 y 87. Lo que dice la investigación del 9/12 (fuentes 
   Nicolás; si una idea es de otro, se lo menciona. Nunca cambiar datos de otro ni inventar números o anécdotas.
 - "Comentá X y te lo mando": junta muchos comentarios, pero LinkedIn lo castiga y obliga a mandar cada cosa a mano.
   Solo si Nicolás lo pide para un post puntual.
+- **Imágenes hechas por GPT (10/12/2026):** si una pieza rinde más como ilustración, foto o meme que como machete
+  hecho con código, dejar un brief en la carpeta de Drive "Nicolás LinkedIn — Arte"
+  (`1bN_EzcmHOTyjw6RsF37FTi3kHe8nm07c`), con el nombre `NB-AAAAMMDD-NN-brief — tema`: qué es, para qué borrador de
+  Buffer, el texto exacto que va en la imagen y el pedido para GPT. La tarea de @Meli_Sellers (X) se lo pasa a GPT y
+  carga la imagen en el borrador (ver `TAREA-ARTE-para-chat-X.md`). Cada sábado, revisar la carpeta: si una imagen ya
+  está cargada, anotarla en `temas.md`.
 - **3 posts por semana**, martes a jueves 9:00.
 - **Formato:** imagen fija (machete, diagrama del sistema, dato con gráfico) en 1080 x 1350, o texto con historia
   propia. **Nada de video animado.** Carrusel PDF solo si el contenido pide 6 a 10 láminas.
