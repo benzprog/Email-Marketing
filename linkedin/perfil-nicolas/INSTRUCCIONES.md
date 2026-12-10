@@ -52,6 +52,16 @@ desde noviembre, entre 33 y 87. Lo que dice la investigación del 9/12 (fuentes 
 - Lo que funciona en LinkedIn Argentina (9/12): los posts de practicantes contando su uso real de IA (Pierpaolo
   Barbieri, meses programando con IA, 531 reacciones) y los hitos o historias personales superan por lejos a
   anuncios y reportes. "Comentá X y te lo mando" sube comentarios pero LinkedIn lo castiga: no se usa.
+- **Objetivo número uno: interacción (Nicolás, 10/12/2026).** Vale el humor y la polémica, elegidos por lo que la
+  gente comparte, no por gusto propio. Mezcla semanal: 1 de humor del rubro (formato "el CV vs la realidad",
+  confesión propia, chiste interno de logística u oficina), 1 opinión discutible respaldada por sus sistemas, 1 de
+  valor (machete o historia de sistema). Datos del 10/12: ganchos de intriga, emocionales y contrarios rinden 4 a 8
+  veces más que los que abren con pregunta; imagen con texto ingenioso es el mejor formato de humor. Humor sin
+  burlarse de personas o empresas con nombre, sin política ni religión.
+- **Copiar posts ajenos: no.** Se toma el formato o la estructura de un post ganador y se arma con la experiencia de
+  Nicolás; si una idea es de otro, se lo menciona. Nunca cambiar datos de otro ni inventar números o anécdotas.
+- "Comentá X y te lo mando": junta muchos comentarios, pero LinkedIn lo castiga y obliga a mandar cada cosa a mano.
+  Solo si Nicolás lo pide para un post puntual.
 - **3 posts por semana**, martes a jueves 9:00.
 - **Formato:** imagen fija (machete, diagrama del sistema, dato con gráfico) en 1080 x 1350, o texto con historia
   propia. **Nada de video animado.** Carrusel PDF solo si el contenido pide 6 a 10 láminas.
