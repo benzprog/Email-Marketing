@@ -43,5 +43,9 @@ Pedido de Nicolás, 10/12/2026.
 
 | Brief | Para qué post | Necesita |
 |---|---|---|
-| NB-20261210-01 · LinkedIn Roast del perfil | Post de humor, fecha a definir (no hay borrador todavía) | La captura de su perfil que tiene que pasar Nicolás |
 | NB-20261210-02 · "Mi sistema de IA falló" | Borrador `6b19a8dc683a456f782b086d`, jueves 17/12 9:00 | Nada |
+| NB-20261210-03 · Meme: "Yo en la panza de mi mamá en vez de estar aprendiendo Excel e IA" | Borrador `6b1aa9d6ba910e99380dd8da`, miércoles 23/12 9:00 | Nada |
+| NB-20261210-04 · Meme: "Automaticé la mañana" (dos viñetas) | Borrador `6b1aa9d7ba910e99380dd8db`, martes 29/12 9:00 | Nada |
+
+Humor de esta cuenta: memes de oficina, Excel, IA y logística, del tipo que se comparte en grupos de trabajo.
+**Nada de "roast" del perfil de Nicolás** (lo pidió él, 10/12/2026).

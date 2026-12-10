@@ -53,8 +53,9 @@ desde noviembre, entre 33 y 87. Lo que dice la investigación del 9/12 (fuentes 
   Barbieri, meses programando con IA, 531 reacciones) y los hitos o historias personales superan por lejos a
   anuncios y reportes. "Comentá X y te lo mando" sube comentarios pero LinkedIn lo castiga: no se usa.
 - **Objetivo número uno: interacción (Nicolás, 10/12/2026).** Vale el humor y la polémica, elegidos por lo que la
-  gente comparte, no por gusto propio. Mezcla semanal: 1 de humor del rubro (formato "el CV vs la realidad",
-  confesión propia, chiste interno de logística u oficina), 1 opinión discutible respaldada por sus sistemas, 1 de
+  gente comparte, no por gusto propio. Mezcla semanal: 1 de humor del rubro (memes de oficina, Excel, IA y logística, como
+  "yo en la panza de mi mamá en vez de estar aprendiendo Excel e IA" o "el CV vs la realidad"; **nada de roast del
+  perfil de Nicolás**, 10/12/2026), 1 opinión discutible respaldada por sus sistemas, 1 de
   valor (machete o historia de sistema). Datos del 10/12: ganchos de intriga, emocionales y contrarios rinden 4 a 8
   veces más que los que abren con pregunta; imagen con texto ingenioso es el mejor formato de humor. Humor sin
   burlarse de personas o empresas con nombre, sin política ni religión.

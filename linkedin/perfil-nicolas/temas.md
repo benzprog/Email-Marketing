@@ -63,6 +63,8 @@ Las tablas de arriba quedan como historial; los que no dicen "Publicado" ya no e
 | 2026-12-15 09:00 | Polémica + mis sistemas: "si hacés la misma tarea 3 veces por semana y no la automatizaste, te falta decidirlo" | Imagen fija (semana-2026-12-07/12) | 6b19a8dcb3ec537295afaed5 | Este repo | Borrador |
 | 2026-12-16 09:00 | Logística + IA: los 12 KPIs del depósito, con el pedido para que la IA los calcule | Imagen fija (semana-2026-12-07/11) | 6b1948db82d9b3519eb29cf1 | Números de ejemplo | Borrador |
 | 2026-12-17 09:00 | Mis sistemas: la tarea que falló (2 posts de Pana quedaron en borrador el 28/11) y el control que se sumó | Texto | 6b19a8dc683a456f782b086d | `linkedin/INSTRUCCIONES.md` paso 6 y `linkedin/temas.md` | Borrador |
+| 2026-12-23 09:00 | Humor: meme "yo en la panza de mi mamá en vez de estar aprendiendo Excel e IA" | Meme (GPT, brief NB-20261210-03) | 6b1aa9d6ba910e99380dd8da | — | Borrador sin imagen todavía |
+| 2026-12-29 09:00 | Humor: meme "automaticé la mañana" (dos viñetas) | Meme (GPT, brief NB-20261210-04) | 6b1aa9d7ba910e99380dd8db | — | Borrador sin imagen todavía |
 | 2026-12-22 09:00 | IA: tabla periódica de la IA | Imagen fija (semana-2026-11-30/08) | 6b0835bba9849181fe5452cf | — | Borrador |
 
 La tabla periódica del ecommerce (6b0835ba4554371a1460065a) se borró el 9/12 a la tarde: no tenía ángulo de IA.
