@@ -58,7 +58,7 @@ Las tablas de arriba quedan como historial; los que no dicen "Publicado" ya no e
 
 | Fecha sugerida | Tema | Formato | Id Buffer | Fuente | Estado |
 |---|---|---|---|---|---|
-| 2026-12-10 09:00 | Polémica + dato: "El problema de la IA en la logística argentina no es la IA" (Barómetro ARLOG 2026) | Imagen fija (semana-2026-12-07/10) | 6b1948da2640f681d1fd0487 | Barómetro ARLOG 2026 vía mercado.com.ar (1/12) y Noticias Argentinas (7/12) | Borrador |
+| 2026-12-10 10:36 | Polémica + dato: "El problema de la IA en la logística argentina no es la IA" (Barómetro ARLOG 2026) | Imagen fija (semana-2026-12-07/10) | 6b1948da2640f681d1fd0487 | Barómetro ARLOG 2026 vía mercado.com.ar (1/12) y Noticias Argentinas (7/12) | Publicado el 10/12 10:36 |
 | 2026-12-11 09:00 | Humor: jefe de envíos, lo que dice el CV vs lo que es en diciembre | Imagen fija (semana-2026-12-07/13) | 6b1aa4c23a49efafa177193a | — | Borrador |
 | 2026-12-15 09:00 | Polémica + mis sistemas: "si hacés la misma tarea 3 veces por semana y no la automatizaste, te falta decidirlo" | Imagen fija (semana-2026-12-07/12) | 6b19a8dcb3ec537295afaed5 | Este repo | Borrador |
 | 2026-12-16 09:00 | Logística + IA: los 12 KPIs del depósito, con el pedido para que la IA los calcule | Imagen fija (semana-2026-12-07/11) | 6b1948db82d9b3519eb29cf1 | Números de ejemplo | Borrador |
