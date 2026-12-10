@@ -139,7 +139,39 @@ def sistemas():
             f'<div class="pie"><span>Nicolás Benítez</span><span>Sistemas reales, armados con Claude</span></div></div>')
 
 
-PIEZAS = {"10_arlog_ia_logistica": arlog(), "11_kpis_deposito": kpis(), "12_mis_sistemas": sistemas()}
+# ---------- 13 · Humor: jefe de envíos, el CV vs diciembre (formato "job description reality check") ----------
+CV = [("Coordinación de la distribución", "Explicar por qué “llega hoy” puede ser a las 21:58"),
+      ("Gestión de transportistas", "Llamar cuatro veces al fletero que “ya está saliendo”"),
+      ("Optimización de rutas", "Rearmar todo porque cortaron una calle"),
+      ("Control de inventario", "Buscar la caja que el sistema jura que existe"),
+      ("Atención de reclamos", "Contestar “¿y mi pedido?” todo el día"),
+      ("Trabajo bajo presión", "Diciembre")]
+CV_CSS = BASE + """
+#pz{background:#f2ede4;color:#141414}
+.ant{position:absolute;left:66px;top:66px;font:700 25px Inter;letter-spacing:.12em;color:#8a8273}
+.t{position:absolute;left:62px;right:60px;top:106px;font:800 80px/.98 Archivo;letter-spacing:-.045em}
+.t em{font-style:normal;color:#e8461b}
+.cols{position:absolute;left:60px;right:60px;top:318px;display:grid;grid-template-columns:1fr 1fr;gap:0 18px;
+      font:800 22px Inter;letter-spacing:.1em;color:#8a8273}
+.l{position:absolute;left:60px;right:60px;top:362px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:14px}
+.a{background:#fff;border:2px solid #d9d1c2;border-radius:16px;padding:20px 22px;font:600 29px/1.2 Inter;color:#6d675c;
+   text-decoration:line-through;text-decoration-color:#e8461b;text-decoration-thickness:3px;display:flex;align-items:center}
+.b{background:#141414;color:#fff;border-radius:16px;padding:20px 22px;font:800 29px/1.2 Inter;display:flex;align-items:center}
+.f:last-child .b{background:#e8461b;font-size:44px}
+.pie{position:absolute;left:66px;right:66px;bottom:40px;display:flex;justify-content:space-between;font:800 23px Inter}
+"""
+
+
+def cv():
+    fs = "".join(f'<div class="f"><div class="a">{a}</div><div class="b">{b}</div></div>' for a, b in CV)
+    return (f'<style>{CV_CSS}</style><div id="pz"><div class="ant">JEFE DE ENVÍOS · EDICIÓN DICIEMBRE</div>'
+            f'<div class="t">Lo que dice el CV.<br><em>Lo que es en realidad.</em></div>'
+            f'<div class="cols"><span>EL CV</span><span>LA REALIDAD</span></div><div class="l">{fs}</div>'
+            f'<div class="pie"><span>Nicolás Benítez</span><span>Fui jefe de envíos. Doy fe.</span></div></div>')
+
+
+PIEZAS = {"10_arlog_ia_logistica": arlog(), "11_kpis_deposito": kpis(), "12_mis_sistemas": sistemas(), "13_cv_vs_diciembre": cv()}
 
 with sync_playwright() as pw:
     b = pw.chromium.launch()
