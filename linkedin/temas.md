@@ -389,7 +389,9 @@ Por eso los textos de video de la semana del 30/11 llevan temas técnicos o prá
 
 | 2026-12-05 | Córdoba (20 empresas: Córdoba capital, Villa Carlos Paz, Villa María, Río Cuarto, San Francisco, Río Tercero, Jesús María, Alta Gracia) | Prospectos LinkedIn 2026-12-05 |
 
-Próxima zona: Santa Fe.
+| 2026-12-12 | Santa Fe (17 empresas: Rosario, Santa Fe capital, Rafaela, Venado Tuerto, Reconquista) | Prospectos LinkedIn 2026-12-12 |
+
+Próxima zona: Mendoza.
 
 ## Banco de ideas (no publicadas todavía)
 
