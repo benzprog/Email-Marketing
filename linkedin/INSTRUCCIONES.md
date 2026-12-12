@@ -18,7 +18,7 @@ Si Nicolás pide un cambio de criterio, se actualiza acá.
   `download_file_content`). Antes de publicar una: **tapar direcciones (calle y altura), apellidos, patentes y
   caras de particulares** (Nicolás, 9/11/2026: el número de departamento solo, sin dirección, se puede dejar), no inventar qué productos se usaron (describir solo lo que se ve) y
   guardar la pieza en `linkedin/obras/`. Anotar en `temas.md` qué fotos ya se usaron.
-  Usadas: "Casa cliente de noche" (5/11/2026), "AER Av Cordoba" (hall con listones, 12/11/2026), "AER Julian Alvarez" (palier con jardín, 1/12/2026), "AER Pasaje1" (hall de doble altura, 8/12/2026), "Arquitecto Country" (techo de hormigón, 10/12/2026).
+  Usadas: "Casa cliente de noche" (5/11/2026), "AER Av Cordoba" (hall con listones, 12/11/2026), "AER Julian Alvarez" (palier con jardín, 1/12/2026), "AER Pasaje1" (hall de doble altura, 8/12/2026), "Arquitecto Country" (techo de hormigón, 10/12/2026), "Arquitecto Country3" (otra vista de la misma obra, 17/12/2026).
 - **Fotos de productos Tenaruz:** carpeta de Google Drive de Nicolás `1ftdxxme5BlmFje06BQVHOMcohV5OSUS4`
   (subcarpetas "Lamparas Led", "Fuentes Switching TZ", "Apliques y Estacas", "Proyectos Clientes").
   Las ya recortadas y listas para usar están en `linkedin/kit/productos/` (GU10 7 W, MR16 5 W en
@@ -259,7 +259,8 @@ iguales, demasiado texto y ninguna imagen. Para que parezca de diseño:
   los servidores de descarga de Drive, así que los videos **no pasan por el repo**. Buffer los toma directo
   del Drive con este link (el archivo tiene que estar compartido como "cualquier persona con el link"):
   `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t`
-  En `create_post`: `assets: [{video: {url, metadata: {title}}}]`. Confirmar en la respuesta que el asset
+  Desde el 12/12/2026 `create_post` toma los archivos por id: primero `upload_asset` con esa url (y `name` terminado en .mov),
+  después `assets: [{video: {id, metadata: {title}}}]`. Lo mismo para las imágenes (url de raw.githubusercontent). Buffer guarda su copia. Confirmar en la respuesta que el asset
   figura como `video` con `durationMs` mayor que 0; si no, Buffer no pudo leerlo y no se programa.
 - **No mover, renombrar ni borrar** un video de la carpeta hasta que su post figure `sent`: Buffer lo baja al
   publicar. Después de la hora de publicación, revisar con `get_post` que haya quedado `sent` y sin `error`.

@@ -54,6 +54,13 @@ Sirve para no repetir temas. Cada semana se agrega al final.
 | 2026-12-09 | 11:00 | Video "Plantilla" (Producción septiembre): dicroica IP20 dentro de aplique IP65 Tenaruz (mismo texto del 4/12, que no había salido) | Video | 6b1407084720f928013d3cc8 |
 | 2026-12-10 | 11:00 | Obra de un cliente en curso: techo de hormigón visto con plafones de aplicar de 4 luces (foto real del Drive, "Arquitecto Country") | Foto | 6b1407094720f928013d3d1d |
 | 2026-12-11 | 11:00 | Producto Tenaruz: LED Stick T45 E27 12 W 6000 K (950 lm, 270°, 130 × Ø45 mm, no dimerizable; ficha del catálogo) | Foto de producto | 6b14070a7e80376477086625 |
+| 2026-12-11 | 09:56 | ~~Repetido~~: alguien publicó al instante desde Buffer el borrador viejo del 2/12 (luxómetro, mismo texto y video que el 7/12). No lo hizo la tarea | Video | 6b0acc548e7dd71de78b9d17 |
+| 2026-12-12 | 11:00 | ~~Repetido~~: el borrador viejo del 4/12 (IP20 en aplique IP65, igual al del 9/12) fue pasado a programado el 11/12 a las 9:56, fuera de la tarea. Se le avisó a Nicolás el 12/12 a las 9:45; no se tocó | Video | 6b0acc68b8ec87c6cec54d78 |
+| 2026-12-14 | 11:00 | Video "Fuentes swiching" (Producción noviembre): misma potencia, la mitad de corriente (12 V 10 A = 24 V 5 A = 120 W); rango de fuentes slim Tenaruz de la ficha | Video | 6b1d4215669944ad5fd3452c |
+| 2026-12-15 | 11:00 | Producto Tenaruz: PL-D LED G24D 9 W, conexión directa a 220 V sin balasto; variantes de base G24d-1/-2/-3 (1280 lm, 142 lm/W, 50.000 h; ficha del catálogo) | Foto de producto | 6b1d42166424bceeb217f586 |
+| 2026-12-16 | 11:00 | Video "Reflectores" (Producción noviembre): un reflector de 12 V no va a 220 V; línea 10/30/50 W IP65 de la ficha | Video | 6b1d421ce4127730e15f0b62 |
+| 2026-12-17 | 11:00 | Obra de un cliente: otra vista del techo de hormigón ("Arquitecto Country3"), caños antes del hormigonado | Foto | 6b1d4228eb81417f370b4e24 |
+| 2026-12-18 | 11:00 | Video "Fin de año" (Producción noviembre): gracias y pregunta "¿qué querés que te contemos en 2027?" | Video | 6b1d4228669944ad5fd35aa9 |
 
 ## Rotación de productos Tenaruz
 
@@ -65,7 +72,7 @@ Familias de la lista mayorista de noviembre de 2026. Marcar la fecha cuando salg
 | Minidicroicas MR11 GU10 3 W | 3000 K y 2700 K dimerizable (foto nueva: 3000/4000/6000 K DIM, confirmar modelos) | Sí, 3 temperaturas / Sí | |
 | Dicroicas MR16 12 V | 5 W (3000/4000/6000 K) y 7 W | Sí / Sí | Carrusel de márgenes (pendiente de aprobación) |
 | AR70 y AR111 GU10 | AR70 7 W dimerizable, AR111 15 W (y dimerizable) | Sí / Sí | |
-| PLL 2G11 18 W y PLD G24D 9 W | Reemplazo de compactas en artefactos de embutir | Sí / Sí | |
+| PLL 2G11 18 W y PLD G24D 9 W | Reemplazo de compactas en artefactos de embutir | Sí / Sí | PL-D G24D 9 W: 2026-12-15 (foto de producto, `semana-2026-12-14/02_pld_g24d.png`). PLL 2G11 todavía no |
 | Stick T45 E27 12 W | 6000 K (la ficha del catálogo solo trae TZ-STICKE27-12W-6K) | Sí / Sí | 2026-12-11 (foto de producto con datos de la ficha, `semana-2026-12-07/05_stick_t45.png`) |
 | Bipin G4 12 V | COB 2 W y SMD 4 W, "no flicker" AC/DC | Sí, COB 2 W en 3 temperaturas / Sí | |
 | Bipin G9 220 V | COB 3 W y SMD 6 W | Revisar foto / Sí | |
@@ -75,9 +82,9 @@ Familias de la lista mayorista de noviembre de 2026. Marcar la fecha cuando salg
 | Spot de embutir para minidicroica | Antideslumbrante Ø64 | Sí / Revisar | |
 | Apliques de aluminio GU10 | Curvo y recto, 1 y 2 luces, negro | Sí (con fotos de ambiente) / Sí | 2026-11-11 (carrusel: IP65, clase I, 7 W máx., medidas, bulto); 2026-12-09 (video: dicroica IP20 dentro del aplique IP65; el del 4/12 no salió) |
 | Estacas | Aluminio GU10, para minidicroica, solar | Sí / Sí | 2026-11-19 (video "Estaca solar"; sin datos técnicos) |
-| Reflectores 12 V | 10, 30 y 50 W | Sí / Sí | |
+| Reflectores 12 V | 10, 30 y 50 W | Sí / Sí | 2026-12-16 (video "Reflectores" con datos de la ficha) |
 | Spots cabezal y plafones 12 V | Cabezal 2,5–3 W, plafón Ø60, paneles Ø70 y Ø83, minispot 1 W | Sí / Sí | |
-| Fuentes switching slim 12 V y 24 V | De 1 A a 16,6 A | Sí / Sí | Ejemplo de fuente en el post del 29/10 |
+| Fuentes switching slim 12 V y 24 V | De 1 A a 16,6 A | Sí / Sí | Ejemplo de fuente en el post del 29/10; 2026-12-14 (video "Fuentes swiching" con el rango de la ficha) |
 | Línea completa (resumen por familias) | Todas las anteriores | — | 2026-11-23 (video "TENARUZ- versión corta"; sin datos técnicos) |
 
 ## Videos (carpetas de Drive "videos de Pana" y "Producción septiembre")
@@ -112,15 +119,16 @@ Carpeta "Producción septiembre" (`1VcWZn0jAh3qzQ6K5EW7VtcOIIy3phP-L`, subidos e
 | Plantilla | 17ufvaQCqFTIY2-WM8u0saYtOXL_HVxHb | 20 MB (13 s) | 2026-12-09 11:00 (6b1407084720f928013d3cc8) (otro archivo que el "Plantilla" de la otra carpeta). El post del 4/12 (6b0acc68b8ec87c6cec54d78) quedó en borrador y no salió |
 | Pared oficina | 1PMhcLsIIitWgGUBMEdnzvtAckVNFFEHJ | 23 MB (22 s) | 2026-11-26 11:00 (6b0191f3d5eabfb8cc2e2bdf) |
 
-Carpeta "Producción noviembre" (`1Mr4WjpbUydBycjjOIsrrIW49jm1hnx3u`, compartida por Nicolás el 9/12/2026, sin documento de descripción):
+Carpeta "Producción noviembre" (`1Mr4WjpbUydBycjjOIsrrIW49jm1hnx3u`, compartida por Nicolás el 9/12/2026, sin documento de descripción; revisada el 12/12: sin videos nuevos).
+Desde el 12/12 los videos se suben a Buffer con `upload_asset` (url de descarga de Drive) y el post se crea con el id del asset; Buffer guarda su propia copia, así que el archivo de Drive ya no hace falta al publicar.
 
 | Archivo | Id de Drive | Peso | Publicado |
 |---|---|---|---|
-| Fuentes swiching | 1VuX4_NaiQkAl-QvExwhmnADJTR80Y4RH | 28 MB | |
-| Reflectores | 1mhllXm9Jph_kLSBPlt-_KxkyyTbjpkzx | 10 MB | |
-| Mini spots | 1Er7QzZxqsoUy8mRTpg4Wvo3d--tqchRX | 22 MB | |
-| Fin de año | 1e3szUKybqKSAbIvHflAxUSnzpfP0VtF1 | 29 MB | |
-| Presentamos a Yami | 1X3tsFx1u-Xz78-CqEMLeEZnq2vwc67WW | 38 MB | |
+| Fuentes swiching | 1VuX4_NaiQkAl-QvExwhmnADJTR80Y4RH | 28 MB (20 s) | 2026-12-14 11:00 (6b1d4215669944ad5fd3452c) |
+| Reflectores | 1mhllXm9Jph_kLSBPlt-_KxkyyTbjpkzx | 10 MB (13 s, vertical) | 2026-12-16 11:00 (6b1d421ce4127730e15f0b62). Se bajó y se miró: presentan los reflectores Tenaruz de 12 V en un escritorio con el cartel de Pana, con subtítulos |
+| Mini spots | 1Er7QzZxqsoUy8mRTpg4Wvo3d--tqchRX | 22 MB | Sin usar |
+| Fin de año | 1e3szUKybqKSAbIvHflAxUSnzpfP0VtF1 | 29 MB (32 s) | 2026-12-18 11:00 (6b1d4228669944ad5fd35aa9) |
+| Presentamos a Yami | 1X3tsFx1u-Xz78-CqEMLeEZnq2vwc67WW | 38 MB | Sin usar (falta saber quién es Yami y qué hace para el texto) |
 | Estaca modificado | 1TcV7ihugV-3yguzCKoe2zw6o-2ADazsf | 11 MB | |
 | Promo bancaria | 1A6ttuqggWWWMENieijQPFqf2fNV1jV9x | 12 MB | Confirmar con Nicolás si sigue vigente y si se puede publicar (puede tener condiciones o precios) |
 | Promo pelotas | 1rQB1m3Ha05-KpL6yajyBsWIVQ3E-CGlJ | 11 MB | Confirmar con Nicolás si sigue vigente y si se puede publicar |
@@ -215,6 +223,18 @@ Datos al 7/11/2026 para los posts hasta el 6/11, actualizados al 14/11/2026 para
 | 2026-12-02 | Video "Plantilla" (SRT 84/2012) | Video | no salió (borrador) | | | | |
 | 2026-12-03 | Producto Tenaruz: mini spot COB 3 W | Foto de producto | 2 | 1 | 0 | 0 | 0 |
 | 2026-12-04 | Video "Plantilla" (IP20 en aplique IP65) | Video | no salió (borrador) | | | | |
+| 2026-12-07 | Video "Plantilla" (SRT 84/2012, luxómetro) | Video | 3 | 1 | 0 | 0 | 0 |
+| 2026-12-08 | Obra de un cliente: hall de doble altura | Foto | 1 | 1 | 0 | 0 | 0 |
+| 2026-12-09 | Video "Plantilla" (IP20 en aplique IP65) | Video | 1 | 1 | 0 | 0 | 0 |
+| 2026-12-10 | Obra de un cliente: techo de hormigón | Foto | 3 | 3 | 0 | 0 | 0 |
+| 2026-12-11 | Producto Tenaruz: Stick T45 | Foto de producto | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-11 | Repetido del luxómetro (publicado fuera de la tarea) | Video | 0 | 0 | 0 | 0 | 0 |
+
+Datos al 12/12 (Buffer los actualizó a las 8:52). Los de la semana anterior no cambiaron: "Pin pong" 0, palier 1, mini spot 2.
+Lectura al 12/12: la semana del 7/12 fue igual de baja: 0 a 3 impresiones por post y 1 a 3 personas. El mejor fue la foto de obra del techo de hormigón
+(3 impresiones, 3 personas, la única con interacción, 33 %). Los videos "Plantilla" quedaron en 3 y 1. Cuarta semana seguida floja para los videos, pero
+con estos números ningún formato se separa: el problema sigue siendo la distribución de la página. Por la foto de obra, la semana del 14/12 lleva otra vista
+de la misma obra; por lo de producto, fuentes, PL-D y reflectores con datos de ficha. Se mantiene la mezcla (3 videos) hasta que Nicolás diga otra cosa.
 
 Actualización al 28/11 de la semana del 16/11: Teatro San Martín 10 impresiones; "Producto nuevo" 9 (4 personas, 4 reproducciones);
 "Depósito2" 4; "Estaca solar" 3; "¿Y todo esto?" 3. Los de la semana del 23/11 todavía pueden sumar.
@@ -339,6 +359,23 @@ Por eso los textos de video de la semana del 30/11 llevan temas técnicos o prá
 - Fotos de obra que quedan sin usar: "AER La Pampa" (parece render, confirmar con Nicolás si es foto real), "Arquitecto Country1" y "Arquitecto Country3", "Edificio Espacio Bonifacio" y "Bonifacio1" (se ve el nombre del edificio en el vidrio y patentes: hay que taparlos), "Neumáticos Daytona", "Daytona1" y "Daytona2" (no se revisaron), "Casa cliente.jfif" (chica, 434 KB).
 - Stick T45: la ficha del catálogo solo trae 6000 K (TZ-STICKE27-12W-6K); la imagen de `kit/productos/` muestra tres temperaturas. Se usó un recorte de la de 6000 K (`kit/productos/TZ-STICKE27-12W-6K_recorte.jpg`). La ficha dice vida útil "14.999 hs": no se publicó por raro, confirmar con Nicolás.
 - A60 = 60 mm de diámetro (designación de la forma A en milímetros), verificado en Wikipedia "A-series light bulb".
+
+## Notas de la semana del 14/12
+
+- Mezcla según el prompt de la tarea: 3 videos (lunes, miércoles y viernes) de "Producción noviembre" y fotos los otros días. Quedan 5 videos sin usar.
+- Fotos de obra: "Neumáticos Daytona", "Daytona1" y "Daytona2" se revisaron el 12/12: muestran marcas grandes de terceros (Bridgestone, RFT) y una persona
+  en un banner; tapar todo eso a mano dejaba la foto con parches visibles, así que no se usaron. "Arquitecto Country1" es la misma obra del 10/12 con la
+  escalera (sin usar). Se usó "Arquitecto Country3" (`obras/2026-12-17_techo_hormigon_vista2.jpg`).
+- PL-D G24D: la ficha trae solo 4000 y 6000 K; la foto de `kit/productos/` muestra también 3000 K y sellos, por eso se usó un recorte sin la de 3000 K
+  ni los sellos (`kit/productos/TZ-PLDG24D-9W-4K-6K_recorte.jpg`). La ficha no dice qué variante de base G24d es (-1, -2 o -3): preguntarle a Nicolás.
+  Verificado: Philips PL-C 2 pines usa G24d-1 para 10 y 13 W, G24d-2 para 18 W y G24d-3 para 26 W (ficha de Signify). La ficha dice "reemplaza a las
+  Dulux de 26 W" con 1280 lm: no se publicó (una compacta de 26 W da más flujo).
+- Gota G45: la ficha dice Ø42 × 78 mm (el nombre G45 sugiere 45 mm) y solo trae 4000 K y 3000 K dimerizable, mientras las fotos muestran tres temperaturas
+  en las dos versiones. No se usó: confirmar con Nicolás.
+- AR111 15 W: la ficha trae 3000 K, 4000 K y 4000 K dimerizable; la foto de `kit/productos/` muestra la dimerizable en tres temperaturas. Confirmar antes de usar.
+- Reflectores: la ficha nombra los modelos TZ-FL12V-…; la tabla de fotos dice TZ-FL12-…. Confirmar el código.
+- Cielorraso modular Durlock: grilla de 0,61 × 0,61 m o 0,61 × 1,22 m (ficha técnica de Durlock). Queda para un post de paneles.
+- Script: `kit/ejemplos/piezas_semana_2026_12_14.py`.
 
 ## Prospectos (rotación de zonas)
 
